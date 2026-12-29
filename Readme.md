@@ -41,7 +41,7 @@ Why one payment was flagged:
 
 ## How to run
 1. Download the [Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) and put `creditcard.csv` in this folder.
-2. Install the libraries: `pip install -r requirements.txt`
+2. Install the libraries: `pip install -r requirement.txt`
 3. Train the model: `python train.py`
 4. Create the explanation plots: `python explain.py`
 
