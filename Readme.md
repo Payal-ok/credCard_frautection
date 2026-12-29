@@ -9,8 +9,7 @@ Fraud is very rare (473 of 283,726 payments, 0.167%), so accuracy is misleading.
 
 [Credit Card Fraud](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) Detection, published on Kaggle by the Machine Learning Group of ULB (Université Libre de Bruxelles).
 
-It has 284,807 transactions made by European cardholders in September 2013. The file is not included in this repository because it is larger than GitHub's 100 MB limit.
-
+It has 284,807 transactions made by European cardholders in September 2013. 
 ## Approach
 - Removed duplicate rows
 - Split the data 60/20/20 (train, validation, test), keeping the fraud share equal
